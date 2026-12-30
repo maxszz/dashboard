@@ -1,6 +1,6 @@
-# ApexLABSS Reel Command Center
+# My Project 46956
 
-A local desktop utility built with Python and Streamlit for managing short-form YouTube uploads across ApexLABSS-operated channels.
+A local desktop utility built with Python and Streamlit for managing short-form YouTube uploads across authorized channels.
 
 ## What It Does
 - Authenticates connected YouTube accounts via Google OAuth 2.0 (YouTube Data API v3)
@@ -13,4 +13,4 @@ A local desktop utility built with Python and Streamlit for managing short-form 
 - This repository contains documentation only. No application source code, API keys, or OAuth credentials are stored here.
 
 ## Privacy Policy
-See [PRIVACY.md](./PRIVACY.md) for details on how Google and YouTube account data is handled.
+See [PRIVACY.md](https://github.com/maxszz/dashboard/blob/main/PRIVACY.md) for details on how Google and YouTube account data is handled.
