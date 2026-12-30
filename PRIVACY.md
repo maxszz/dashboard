@@ -1,10 +1,10 @@
-# Privacy Policy — ApexLABSS Reel Command Center
+# Privacy Policy — My Project 46956
 
 **Effective Date:** December 30, 2026  
-**Operator:** ApexLABSS (`maxszz`)
+**Operator:** maxszz
 
 ## 1. Overview
-ApexLABSS Reel Command Center is a local desktop tool used internally to upload videos and review basic channel activity on authorized YouTube channels via the YouTube Data API v3. It is not offered as a public cloud service.
+My Project 46956 is a local desktop tool used internally to upload videos and review basic channel activity on authorized YouTube channels via the YouTube Data API v3. It is not offered as a public cloud service.
 
 ## 2. Information Accessed
 When you authorize a YouTube channel through Google OAuth 2.0, the tool accesses only the data needed to operate the dashboard:
